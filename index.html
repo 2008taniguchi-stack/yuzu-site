@@ -441,11 +441,15 @@ button:focus-visible {
 .hero-scroll {
   position: absolute;
   left: 50%;
-  bottom: 88px;
+  bottom: 16px;
   transform: translateX(-50%);
   color: var(--color-text-sub);
   width: 14px;
   height: 44px;
+}
+/* 画面が低い場合はスクロールキューを消してコンテンツとの重なりを防ぐ */
+@media (max-height: 780px) {
+  .hero-scroll { display: none; }
 }
 
 /* ============ セクション2: 営業時間 ============ */
